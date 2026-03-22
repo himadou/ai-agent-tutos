@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Python Tips",
+    "content": "- Use list comprehensions instead of for-loops when possible\n- Prefer f-strings over .format()\n- Use pathlib instead of os.path",
+    "created_at": "2026-03-22T04:39:39.075505+00:00"
+  },
+  {
+    "title": "Build Startup",
+    "content": "The new way of building startup",
+    "created_at": "2026-03-22T05:29:50.077983+00:00"
+  }
+]
